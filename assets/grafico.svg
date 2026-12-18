@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#070b14"/>
+<text x="36" y="48" fill="#eef4fb" font-family="sans-serif" font-size="26" font-weight="700">ARA 1919 — Seafood Freshness Guide</text>
+<text x="36" y="112" fill="#a9bccd" font-family="sans-serif" font-size="16">freshness</text>
+<rect x="36" y="120" width="352" height="22" rx="11" fill="#f87171"/>
+<text x="400" y="137" fill="#eef4fb" font-family="sans-serif" font-size="16" font-weight="700">77</text>
+<text x="36" y="174" fill="#a9bccd" font-family="sans-serif" font-size="16">eyes x10</text>
+<rect x="36" y="182" width="413" height="22" rx="11" fill="#f87171"/>
+<text x="461" y="199" fill="#eef4fb" font-family="sans-serif" font-size="16" font-weight="700">90</text>
+<text x="36" y="236" fill="#a9bccd" font-family="sans-serif" font-size="16">smell x10</text>
+<rect x="36" y="244" width="413" height="22" rx="11" fill="#f87171"/>
+<text x="461" y="261" fill="#eef4fb" font-family="sans-serif" font-size="16" font-weight="700">90</text>
+<text x="36" y="298" fill="#a9bccd" font-family="sans-serif" font-size="16">safe hours (cap 96)</text>
+<rect x="36" y="306" width="229" height="22" rx="11" fill="#f87171"/>
+<text x="277" y="323" fill="#eef4fb" font-family="sans-serif" font-size="16" font-weight="700">50</text>
+</svg>
